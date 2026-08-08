@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* navbar  */
+header {
+
+    width: 100%;
+    height: 90vh;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
+        url('images/pexels-pixabay-326279.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+nav {
+    background-color: rgba(31, 20, 14, 0.85);
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    color: white;
+    font-size: 19px;
+    height: 10vh;
+    position: sticky;
+}
+
+.logo {
+    /* margin-top: 12px; */
+    /* background-color: red; */
+    width: 25%;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    letter-spacing: 4px;
+    font-weight: 900;
+    text-shadow: 2px 4px 5px #E67E22;
+}
+
+.menu {
+
+    /* background-color: yellow; */
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-right: 60px;
+}
+
+.menu a {
+
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    transition: 0.1s ease;
+}
+
+.menu a:hover {
+    color: #E67E22;
+}
+
+main .hero h2 {
+    font-size: 60px;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    align-content: left;
+    color: #E67E22;
+    margin-top: 40px;
+    padding-left: 50px;
+    line-height: 1.3em;
+}
+
+.hero a {
+    padding: 14px 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    border-radius: 25px;
+    text-transform: uppercase;
+    transition: all 1s ease;
+}
+
+.order {
+    background-color: #FF5722;
+    color: #ffffff;
+    font-weight: bolder;
+    box-shadow: 0 4px 15px rgba(46, 204, 113, 0.4);
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+.btn {
+    padding-left: 70px;
+    margin-top: 40px;
+}
+
+.order:hover {
+    background-color: red;
+}
+
+
+/* about section styling */
+
+img{
+    width: 100%;
+    max-width: 300px;
+    object-fit: cover;
+    vertical-align: middle; 
+    transition: all 0.2s ease;
+    flex:1;
+}
+img:hover{
+    transform: scale(0.5);
+}
+
+.wrapper{
+padding: 40px 15px;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-around;
+gap: 5rem;
+}
+.text{
+    flex: 1;
+}
+.about{
+    margin-top: 20px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #FF5722;
+    word-spacing: 2px;
+    letter-spacing: 2px;
+    font-weight: bolder;
+    transition: 0.2s ease;
+}
+.about:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 4px;
+    cursor: pointer;
+}
